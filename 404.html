@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Page not found · Portfolio demos</title>
+<link rel="icon" href="data:,">
+<script>
+// Send /demos/<demo>/<page> to /demos/<demo>/#/<page>.
+var m = location.pathname.match(/^(.*\/)(sales-crm|invoice-extractor|tour-booking)\/(?!assets\/)(.+)$/);
+if (m) location.replace(m[1] + m[2] + "/#/" + m[3]);
+</script>
+<style>body{margin:0;background:#f7f7f5;color:#14213d;font:17px/1.55 system-ui,sans-serif}main{max-width:40rem;margin:0 auto;padding:4rem 1.25rem}a{color:inherit}</style>
+</head>
+<body>
+<main><h1>Page not found</h1><p>The link may be old. <a href="/demos/">See all the demos</a></p></main>
+</body>
+</html>
