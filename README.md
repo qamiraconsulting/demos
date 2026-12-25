@@ -5,5 +5,6 @@ Built files for the portfolio demos by Qamira Consulting. Every company, person 
 | Demo | Folder |
 |---|---|
 | Harbor CRM: sales CRM | `sales-crm` |
+| Alderwyn People: HR software | `HRM Software` |
 | Quillbox: invoice capture | `invoice-extractor` |
 | Tidewander Tours: booking and admin system | `tour-booking` |
