@@ -9,3 +9,11 @@ Built files for the portfolio demos by Qamira Consulting. Every company, person 
 | Quillbox: invoice capture | `invoice-extractor` |
 | Tidewander Tours: booking and admin system | `tour-booking` |
 | CityHop Tours: online booking and payments | `cityhop-tours` |
+| Larkfold Stock: stock and production | `stock-tracker` |
+| Quollway Dispatch: delivery planning | `delivery-dispatch` |
+| Duewell: payment follow-up | `payment-tracker` |
+| Fieldcheck: UAE e-invoice readiness check | `einvoice-checker` |
+
+## Demo video links
+
+The last four demos each have a `videos.json` file in their folder. Paste a video link between the quotes: `main` is the full demo video, and the other names are single steps. Empty links stay hidden.
