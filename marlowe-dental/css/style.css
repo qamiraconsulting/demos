@@ -95,7 +95,7 @@ nav.top a[aria-current],nav.top a:hover{background-size:100% 2px;color:var(--plu
 .team figure{overflow:hidden;border-radius:28px;aspect-ratio:5/5.6;background:var(--blush)}
 .team li:nth-child(3n+1) figure{border-bottom-left-radius:110px}.team li:nth-child(3n) figure{border-top-right-radius:110px}
 .team img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}.team li:hover img{transform:scale(1.04)}
-.solo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:center;margin-top:clamp(32px,4vw,56px)}.solo figure{overflow:hidden;border-radius:28px 110px 28px 28px;aspect-ratio:1/1;background:var(--blush)}.solo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}.solo h3{font-size:clamp(28px,3vw,42px)}.solo .role{font-weight:600;margin:6px 0 16px}.solo .away{margin:12px 0 26px;color:#6b5a68}.team h3{margin-top:20px}.team .role{font-weight:600}.team p+p{margin-top:8px}.team .away{color:#6b5a68}
+.solo{display:grid;grid-template-columns:40% minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center;margin-top:clamp(44px,5vw,72px)}.solo figure{overflow:hidden;border-radius:28px;aspect-ratio:1/1;background:var(--blush)}.solo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}.solo h3{font-size:clamp(28px,3vw,42px)}.solo .role{font-weight:600;margin:6px 0 16px}.solo .away{margin:12px 0 26px;color:#6b5a68}.team h3{margin-top:20px}.team .role{font-weight:600}.team p+p{margin-top:8px}.team .away{color:#6b5a68}
 /* quotes */
 .quotes{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,96px);align-items:center;margin-top:44px}
 blockquote p{font:400 clamp(21px,1.9vw,26px)/1.38 Marcellus,serif;color:var(--plum)}
@@ -219,7 +219,7 @@ body{padding-bottom:72px}.bar1{height:72px}.logo{font-size:22px}.right .btn{disp
 .cta{gap:10px;flex-wrap:nowrap}.cta .btn{flex:1;min-height:54px;padding:0 12px;font-size:16px}.facts{display:none}
 .pic{height:334px}.pic figure{border-radius:24px 24px 24px 150px}.pic img{object-position:50% 48%}.open{left:0;padding:12px 16px;border-radius:18px;font-size:14px}.open b{font-size:18px}
 .why,.two,.tech{grid-template-columns:1fr}.why img,.two img{aspect-ratio:1.15}
-.team{grid-template-columns:1fr 1fr;gap:28px 14px}.solo{grid-template-columns:1fr}.solo figure{aspect-ratio:1.15;border-radius:20px 80px 20px 20px}.team li:last-child:nth-child(odd){grid-column:1/-1}.team li:last-child:nth-child(odd) figure{aspect-ratio:1.25}.team li:last-child:nth-child(odd) img{object-position:50% 22%}.team figure{border-radius:20px!important}.team h3{font-size:20px;margin-top:14px}.team p{font-size:15.5px}.team .role{font-size:15px}
+.team{grid-template-columns:1fr 1fr;gap:28px 14px}.solo{grid-template-columns:1fr}.solo figure{aspect-ratio:1.15;border-radius:20px}.team li:last-child:nth-child(odd){grid-column:1/-1}.team li:last-child:nth-child(odd) figure{aspect-ratio:1.25}.team li:last-child:nth-child(odd) img{object-position:50% 22%}.team figure{border-radius:20px!important}.team h3{font-size:20px;margin-top:14px}.team p{font-size:15.5px}.team .role{font-size:15px}
 .rows a{padding:17px 0}.t summary{gap:4px 14px}.t .more{grid-template-columns:1fr;padding-right:0}
 .t summary .pr{font-size:20px}.est{padding:24px 20px}
 .topts,.form{grid-template-columns:1fr}.crumbs button{font-size:13.5px}.nav2 .btn{padding:0 22px}
