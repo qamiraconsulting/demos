@@ -6,6 +6,7 @@ Built files for the portfolio demos by Qamira Consulting. Every company, person 
 |---|---|
 | Harbor CRM: sales CRM | `sales-crm` |
 | Alderwyn People: HR software | `HRM Software` |
+| Marlowe Dental Studio: dental clinic website | `marlowe-dental` |
 | Quillbox: invoice capture | `invoice-extractor` |
 | Tidewander Tours: booking and admin system | `tour-booking` |
 | CityHop Tours: online booking and payments | `cityhop-tours` |
